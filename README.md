@@ -61,16 +61,16 @@ PS2《聖劍傳說4》（SLPM-66576）繁體中文／~簡體中文版 v1.0~ 中�
 | **繁體中文補丁檔** | `SD4_TW_v1.0.xdelta` | `723,802` Bytes | `939FFDED140FBB4585D5895E3F3A61E1DBD0245E` |
 | **繁體中文說明檔** | `README_TW.txt` | `5,301` Bytes | `C108E22FB97EB3C3754E97CA2D677EAAD9D241B0` |
 | **繁體中文成品 ISO** | `SD4_TW_v1.0_full.iso` | `3,516,530,688` Bytes | `569D862AB65BCBE39F27ED7A86F07D5B14F06844` |
-| ~**簡體中文發布包** | `SD4_CN_v1.0_Patch.zip` | `721,440` Bytes | `A0F40540D401E4688C179563EAC7B5127AA13336`~ |
-| ~**簡體中文補丁檔** | `SD4_CN_v1.0.xdelta` | `730,206` Bytes | `B329E6C00CA08DFFC14A306823FBA9F5C043DDE2`~ |
-| ~**簡體中文說明檔** | `README_CN.txt` | `5,382` Bytes | `4117A3BBD06897081EBFB99112BE7345977C3811`~ |
-| ~**簡體中文成品 ISO** | `SD4_CN_v1.0_full.iso` | `3,516,530,688` Bytes | `5CF968BA0183D291E261B7DCC4F731E37C5B5A62`~ |
+| ~**簡體中文發布包**~ | `SD4_CN_v1.0_Patch.zip` | `721,440` Bytes | `A0F40540D401E4688C179563EAC7B5127AA13336` |
+| ~**簡體中文補丁檔**~ | `SD4_CN_v1.0.xdelta` | `730,206` Bytes | `B329E6C00CA08DFFC14A306823FBA9F5C043DDE2` |
+| ~**簡體中文說明檔**~ | `README_CN.txt` | `5,382` Bytes | `4117A3BBD06897081EBFB99112BE7345977C3811` |
+| ~**簡體中文成品 ISO**~ | `SD4_CN_v1.0_full.iso` | `3,516,530,688` Bytes | `5CF968BA0183D291E261B7DCC4F731E37C5B5A62` |
 
 ---
 
 ## 🛠️ 補丁套用教學與模擬器建議
 
-1. 解壓縮下載的 `SD4_TW_v1.0_Patch.zip`（繁體版）或 ~`SD4_CN_v1.0_Patch.zip`（簡體版）。~
+1. 解壓縮下載的 `SD4_TW_v1.0_Patch.zip`（繁體版）或 `SD4_CN_v1.0_Patch.zip`（簡體版）。
 2. 準備乾淨的日版原版 `Seiken Densetsu 4 (Japan).iso`（請先確認 SHA-1 與上方原片完全一致）。
 3. 開啟 **Delta Patcher** 或 **xdelta UI**，在「Original File」選擇日版原版 ISO，在「XDelta Patch」選擇 `.xdelta` 補丁檔，點擊「Apply Patch」即可生成中文化 ISO。
 4. **PCSX2 模擬器設定建議**：建議使用 PCSX2 v1.7 / v2.0 以上正式版，渲染器（Renderer）建議使用 Vulkan 或 Direct3D 11/12；若畫面邊緣有微幅雜訊，可於進階設定開啟 `Half-pixel Offset（半像素偏移）`。
