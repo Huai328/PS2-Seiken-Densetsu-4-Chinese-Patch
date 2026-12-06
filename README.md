@@ -93,13 +93,12 @@ PS2《聖劍傳說4》（SLPM-66576）繁體中文／簡體中文版 v1.0 中文
 
 ## 遊戲截圖
 
-<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001826" src="https://github.com/user-attachments/assets/bd385a60-a2fc-4d39-82aa-8e4386f7ed6c" />
-<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001815" src="https://github.com/user-attachments/assets/538affe3-b0cb-4d90-b7e0-82f7ae9fe611" />
+<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001348" src="https://github.com/user-attachments/assets/9a68bc5b-dcb7-4a20-9d10-5c92368def3e" />
+<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001326" src="https://github.com/user-attachments/assets/9c0fb3e2-ad7c-41fc-88bb-5009d7c58b14" />
 <img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001554" src="https://github.com/user-attachments/assets/3bc892be-4007-4448-8453-610be70371d5" />
 <img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001527" src="https://github.com/user-attachments/assets/8a95d675-e22e-4806-b917-40d69de2b6b3" />
 <img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001514" src="https://github.com/user-attachments/assets/7f44229e-d81d-4156-9fbf-3c50a0e317ed" />
 <img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001502" src="https://github.com/user-attachments/assets/5a80aecc-78e3-46f7-a12f-fea98f3466bf" />
 <img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001409" src="https://github.com/user-attachments/assets/b9c80d54-32cc-413b-9977-e5f169f60487" />
-<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001348" src="https://github.com/user-attachments/assets/9a68bc5b-dcb7-4a20-9d10-5c92368def3e" />
-<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001326" src="https://github.com/user-attachments/assets/9c0fb3e2-ad7c-41fc-88bb-5009d7c58b14" />
-
+<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001826" src="https://github.com/user-attachments/assets/bd385a60-a2fc-4d39-82aa-8e4386f7ed6c" />
+<img width="817" height="613" alt="Seiken Densetsu 4_SLPM-66576_20261207001815" src="https://github.com/user-attachments/assets/538affe3-b0cb-4d90-b7e0-82f7ae9fe611" />
